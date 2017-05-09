@@ -1,3 +1,6 @@
+## Laravel Homestead
+[Installation tutorial for Windows 10](https://medium.com/@eaimanshoshi/i-am-going-to-write-down-step-by-step-procedure-to-setup-homestead-for-laravel-5-2-17491a423aa)
+
 ## jQuery Tutorials and guides
 
 * [Drag and Drop with jQuery Essential guide](http://www.elated.com/articles/drag-and-drop-with-jquery-your-essential-guide/)
